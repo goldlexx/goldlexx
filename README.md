@@ -16,9 +16,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/goldlexx/image-tools">Goldlexx Tools</a></h3>
-      <p>Бесплатная платформа браузерных инструментов для фотографий и документов. Обработка на устройстве пользователя, пакетные операции, Web Workers и WebAssembly.</p>
-      <p><a href="https://tools.goldlexx.ru/">Открыть портал</a> · <a href="https://photo.goldlexx.ru/">PHOTO</a> · <a href="https://docs.goldlexx.ru/">DOCUMENTS</a></p>
+      <h3><a href="https://github.com/goldlexx/goldlexx-tools">Goldlexx Tools</a></h3>
+      <p>Бесплатная платформа браузерных инструментов для фотографий, документов и аудио с планами развития видео. Обработка на устройстве пользователя, пакетные операции, Web Workers и WebAssembly.</p>
+      <p><a href="https://tools.goldlexx.ru/">Открыть портал</a> · <a href="https://photo.goldlexx.ru/">PHOTO</a> · <a href="https://docs.goldlexx.ru/">DOCUMENTS</a> · <a href="https://audio.goldlexx.ru/">AUDIO</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/goldlexx/nebudu">НЕ БУДУ.</a></h3>
