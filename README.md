@@ -45,9 +45,9 @@
       <p><a href="https://t.me/PrideOneBookingBot">Открыть бота</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/goldlexx/react-mesto-api-full">Mesto Full-stack</a></h3>
-      <p>Фотолента с регистрацией, профилями, карточками и лайками. React-клиент и REST API на Cloudflare Workers с хранением данных в D1.</p>
-      <p><a href="https://goldlexx.github.io/react-mesto-api-full/">Открыть приложение</a> · <a href="https://github.com/goldlexx/react-mesto-api-full">Исходный код</a></p>
+      <h3><a href="https://github.com/goldlexx/TgBotSmoke">НЕ КУРЮ · Telegram bot</a></h3>
+      <p>Бот для личного отслеживания прогресса отказа от сигарет: серии, экономия, достижения, история и поддерживающие сценарии. Cloudflare Workers.</p>
+      <p><a href="https://t.me/ne_kuryu_progress_bot">Открыть бота</a> · <a href="https://github.com/goldlexx/TgBotSmoke">Исходный код</a></p>
     </td>
   </tr>
 </table>
@@ -74,8 +74,8 @@
 
 ## Связанные репозитории
 
-- [НЕ КУРЮ — Telegram-бот](https://github.com/goldlexx/TgBotSmoke)
 - [Movies Explorer — frontend](https://github.com/goldlexx/movies-explorer-frontend) · [API](https://github.com/goldlexx/movies-explorer-api)
+- [Mesto Full-stack](https://github.com/goldlexx/react-mesto-api-full)
 - [Marvel Character Explorer](https://github.com/goldlexx/marvel)
 
 ---
